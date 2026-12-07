@@ -3,7 +3,7 @@
 <div align="center">
 
 <!-- ANIMATED HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0F172A,70:0369A1,100:0284C7&height=230&section=header&text=ANKIT%20PANICKER&fontSize=54&fontColor=F8FAFC&animation=fadeIn&fontAlignY=36&desc=CTO%20%26%20AI%20Systems%20Architect%20%E2%94%82%20AIM%20Systems&descAlignY=58&descSize=18&descColor=38BDF8" alt="Ankit Panicker Header Banner" />
+<img width="100%" src="assets/hero.svg" alt="Ankit Panicker — CTO &amp; AI Systems Architect, AIM Systems" />
 
 <!-- DYNAMIC TYPING HEADLINE -->
 <a href="https://aimsystem.in/">
@@ -534,6 +534,6 @@ Available for **remote B2B product engineering and technical leadership engageme
 
 [↑ Back to top](#top)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0F172A,70:0369A1,100:0284C7&height=105&section=footer" alt="footer wave" />
+<img width="100%" src="assets/footer.svg" alt="footer" />
 
 </div>
