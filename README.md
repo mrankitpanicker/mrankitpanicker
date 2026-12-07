@@ -1,465 +1,517 @@
-# ANKIT PANICKER
+<a id="top"></a>
 
-### CTO & AI Systems Architect · AIM Systems
+<div align="center">
 
-\<p align="center">
-&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:071525,50:075985,100:0EA5E9&height=200&section=header&text=ANKIT%20PANICKER&fontSize=52&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=CTO%20%26%20AI%20SYSTEMS%20ARCHITECT&descAlignY=60&descSize=17&descColor=BAE6FD](https://capsule-render.vercel.app/api?type=waving\&color=0:071525,50:075985,100:0EA5E9\&height=200\&section=header\&text=ANKIT%20PANICKER\&fontSize=52\&fontColor=F8FAFC\&animation=fadeIn\&fontAlignY=38\&desc=CTO%20%26%20AI%20SYSTEMS%20ARCHITECT\&descAlignY=60\&descSize=17\&descColor=BAE6FD)" />
-\</p>
+<!-- ANIMATED HERO BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0F172A,70:0369A1,100:0284C7&height=230&section=header&text=ANKIT%20PANICKER&fontSize=54&fontColor=F8FAFC&animation=fadeIn&fontAlignY=36&desc=CTO%20%26%20AI%20Systems%20Architect%20%E2%94%82%20AIM%20Systems&descAlignY=58&descSize=18&descColor=38BDF8" alt="Ankit Panicker Header Banner" />
 
-\<p align="center">
-&#x20; \<strong>Architecture to production. Ownership through operations.\</strong>
-\</p>
+<!-- DYNAMIC TYPING HEADLINE -->
+<a href="https://aimsystem.in/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=1600&color=38BDF8&center=true&vCenter=true&width=860&height=46&lines=Architecture+to+Production.+Ownership+Through+Operations.;Real-Time+AI+%26+Voice+Systems.+Explicit+Failure+Boundaries.;B2B+SaaS+%E2%80%A2+Distributed+Workers+%E2%80%A2+Recoverable+Workflows." alt="Animated Tagline" />
+</a>
 
-\<p align="center">
-&#x20; B2B SaaS \&nbsp;·\&nbsp; AI Systems \&nbsp;·\&nbsp; Distributed Architecture \&nbsp;·\&nbsp; Platform Engineering
-\</p>
+<br/>
 
-\<p align="center">
-&#x20; \<a href="[https://aimsystem.in/](https://aimsystem.in/)">AIM SYSTEMS\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="[https://aimstudio.co.in/](https://aimstudio.co.in/)">APEX CONNECT\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="[https://theankitpanicker.web.app/](https://theankitpanicker.web.app/)">PORTFOLIO\</a> \&nbsp;·\&nbsp;
-&#x20; \<a href="[https://www.linkedin.com/in/ankit-panicker/](https://www.linkedin.com/in/ankit-panicker/)">LINKEDIN\</a>
-\</p>
+<!-- PRIMARY IDENTITY & ACTION BADGES -->
+[![AIM Systems](https://img.shields.io/badge/AIM_SYSTEMS-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8&labelColor=020617)](https://aimsystem.in/)
+[![APEX Connect](https://img.shields.io/badge/APEX_CONNECT-0369A1?style=for-the-badge&logo=webrtc&logoColor=F8FAFC&labelColor=0F172A)](https://aimstudio.co.in/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8&labelColor=020617)](https://theankitpanicker.web.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=F8FAFC&labelColor=0F172A)](https://www.linkedin.com/in/ankit-panicker/)
+[![Contact](https://img.shields.io/badge/EMAIL-0284C7?style=for-the-badge&logo=gmail&logoColor=F8FAFC&labelColor=0F172A)](mailto:ankit@aimsystem.in)
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1500&color=38BDF8&center=true&vCenter=true&width=750&height=50&lines=Design+the+system.+Build+the+product.;Engineer+for+failure.+Operate+with+confidence.;Real-time+AI.+Reliable+workflows.+Production+systems](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=15\&duration=3000\&pause=1500\&color=38BDF8\&center=true\&vCenter=true\&width=750\&height=50\&lines=Design+the+system.+Build+the+product.;Engineer+for+failure.+Operate+with+confidence.;Real-time+AI.+Reliable+workflows.+Production+systems)." />
-\</p>
+<br/><br/>
 
----
+<!-- QUICK NAVIGATION BAR -->
+<code>[ <a href="#profile">01. PROFILE</a> ]</code> &nbsp;·&nbsp;
+<code>[ <a href="#ownership">02. OWNERSHIP</a> ]</code> &nbsp;·&nbsp;
+<code>[ <a href="#architecture">03. ARCHITECTURE</a> ]</code> &nbsp;·&nbsp;
+<code>[ <a href="#projects">04. DEPLOYMENTS</a> ]</code> &nbsp;·&nbsp;
+<code>[ <a href="#stack">05. STACK</a> ]</code> &nbsp;·&nbsp;
+<code>[ <a href="#principles">06. INVARIANTS</a> ]</code> &nbsp;·&nbsp;
+<code>[ <a href="#telemetry">07. TELEMETRY</a> ]</code> &nbsp;·&nbsp;
+<code>[ <a href="#contact">08. ENGAGE</a> ]</code>
 
-\<a id="profile">\</a>
+</div>
 
-## 01 / Engineering philosophy
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" />
 
-I am **Ankit Panicker**, CTO & AI Systems Architect at **AIM Systems**, and creator of **APEX Connect**.
+<a id="profile"></a>
 
-I design and build software platforms from the ground up, connecting product requirements, system architecture, application engineering, AI integration, infrastructure, and production operations.
+## `01 //` SYSTEM MANIFESTO & PROFILE
 
-My work focuses on systems where engineering decisions have direct business consequences:
+<table>
+<tr>
+<td width="58%" valign="top">
 
-- Multi-tenant SaaS platforms and business applications.
-- Real-time AI, voice and communication systems.
-- Distributed execution and asynchronous workflows.
-- Provider integrations and infrastructure orchestration.
-- Reliability, security, observability and recovery.
+### Product thinking. Systems depth. Delivery ownership.
 
-I approach engineering as an ownership problem, not just an implementation problem.
+I'm **Ankit Panicker**, CTO & AI Systems Architect at **[AIM Systems](https://aimsystem.in/)** and creator of **[APEX Connect](https://aimstudio.co.in/)**.
 
-> A production feature is incomplete until its failure paths, operational visibility, recovery mechanisms and handover are designed.
+I build complete B2B products—from business requirements and system architecture through user experience, frontend applications, backend services, APIs, AI integration, cloud/edge infrastructure, deployment, and ongoing operations.
 
----
+My deepest engineering work sits in **Python backends, Redis coordination, distributed workers, real-time voice orchestration, multi-tenant architecture, and failure recovery**.
 
-## 02 / What I engineer
+I connect technical decisions to the realities of operating a product: latency, cost, security boundaries, deployment risk, recovery, and maintainability.
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+> *"A feature includes its failure handling, observability, recovery, and the ability for another team to operate it."*
 
-### Product & Platform Architecture
+</td>
+<td width="42%" valign="top">
 
-- B2B SaaS architecture
-- Multi-tenant systems
-- RBAC and tenant isolation
-- API-first application design
-- Business workflow automation
-- Self-service product experiences
+```typescript
+// system.identity.ts
+export const ankitPanicker = {
+  role: "CTO & AI Systems Architect",
+  company: "AIM Systems",
+  creatorOf: "APEX Connect",
 
-\</td>
-\<td width="50%" valign="top">
+  focus: [
+    "B2B SaaS and multi-tenant platforms",
+    "Real-time AI and voice systems",
+    "Distributed workers and reliable workflows",
+    "Developer tools and operational platforms",
+  ],
 
-### AI & Real-Time Systems
+  ownership: [
+    "Requirements",
+    "Architecture",
+    "Engineering",
+    "Deployment",
+    "Operations",
+  ],
 
-- Voice AI orchestration
-- Streaming STT / LLM / TTS
-- Model and provider routing
-- AI evaluation and fallbacks
-- Telephony and SIP integration
-- Real-time communication
+  principle: "Leave the customer with a system they can operate.",
+} as const;
+```
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+</tr>
+</table>
 
-### Distributed Systems
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" />
 
-- Redis-backed execution
-- Workers and supervisors
-- Idempotency and deduplication
-- Durable outbox patterns
-- WAL and replay
-- DLQ and reconciliation
+<a id="ownership"></a>
 
-\</td>
-\<td width="50%" valign="top">
+## `02 //` WHAT I TAKE OWNERSHIP OF
 
-### Platform Reliability
+| Area | Engineering Focus & Operational Guarantees |
+| :--- | :--- |
+| **`PRODUCT ARCHITECTURE`** | Requirements, system boundaries, API contracts, and delivery trade-offs |
+| **`B2B SAAS`** | Multi-tenancy, RBAC access control, business workflows, and operational interfaces |
+| **`DISTRIBUTED EXECUTION`** | Queues, workers, idempotency, durable outboxes, WAL, replay, and reconciliation |
+| **`AI & VOICE`** | Real-time orchestration, streaming, provider routing, evaluations, and fallbacks |
+| **`PRODUCT ENGINEERING`** | Frontend applications, backend services, integrations, SDKs, CLI tools, and MCP |
+| **`PLATFORM RELIABILITY`** | Bounded concurrency, backpressure, circuit breakers, and graceful degradation |
+| **`OPERATIONS`** | Telemetry, incident diagnosis, deployment checks, rollback, and restore workflows |
 
-- Observability and tracing
-- Backpressure and concurrency
-- Circuit breakers and retries
-- Deployment and rollback
-- Backup and restoration
-- Incident diagnosis
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" />
 
-\</td>
-\</tr>
-\</table>
+<a id="architecture"></a>
 
----
+## `03 //` DESIGNED FOR EXECUTION. ENGINEERED FOR RECOVERY.
 
-## 03 / Selected engineering work
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2400&pause=1600&color=7DD3FC&center=true&vCenter=true&width=820&height=42&lines=Accept+deliberately.+Execute+predictably.;Bound+concurrency.+Make+retries+safe.;Observe+failures.+Design+the+recovery." alt="Architecture Principles" />
+</div>
 
-### 01 — APEX Connect
+A reference architecture for asynchronous AI and business workflows: explicit admission decisions, durable execution, bounded concurrency, and recoverable failure paths.
 
-**Multi-tenant AI communication and automation platform**
+**Live particle-flow render** (renders and animates natively on GitHub, zero JS required):
 
-\<a href="[https://aimstudio.co.in/](https://aimstudio.co.in/)">
-&#x20; \<img width="100%" src="[https://img.shields.io/badge/EXPLORE_APEX_CONNECT-0369A1?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/EXPLORE_APEX_CONNECT-0369A1?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-\</a>
+<div align="center">
+  <img src="assets/pipeline-flow.svg" width="100%" alt="Animated request pipeline: admission, queue, worker, AI service, result, with a dashed retry/recovery loop" />
+</div>
 
-An AI-powered business communication platform built around real-time voice orchestration, WhatsApp workflows, campaign execution and operational management.
-
-**Engineering areas**
-
-- Multi-tenant architecture and access control.
-- Real-time STT → LLM → TTS orchestration.
-- Telephony integrations and DID management.
-- Distributed workers and campaign execution.
-- Queue coordination, retries and dead-letter handling.
-- Usage metering, tenant budgets and rate limiting.
-- Operational dashboards and observability.
-
-`Python` `FastAPI` `Redis` `React` `TypeScript` `Docker` `AI` `Telephony`
-
----
-
-### 02 — APEX AI Shortz
-
-**Local AI media generation pipeline**
-
-\<a href="[https://github.com/mrankitpanicker/apex-ai-shortz](https://github.com/mrankitpanicker/apex-ai-shortz)">
-&#x20; \<img width="100%" src="[https://img.shields.io/badge/VIEW_SOURCE_CODE-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_SOURCE_CODE-0F172A?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-
-A local-first AI media generation system combining speech synthesis, transcription alignment, subtitle generation and video rendering.
-
-**Pipeline**
-
-`Script → XTTS → Whisper → Subtitle Alignment → FFmpeg → Video`
-
-**Engineering areas**
-
-- FastAPI job submission.
-- Redis-backed background execution.
-- GPU-aware worker lifecycle.
-- Speech synthesis and transcription.
-- FFmpeg rendering pipeline.
-- Monitoring, testing and desktop interface.
-
-`Python` `FastAPI` `Redis` `PyTorch` `CUDA` `Whisper` `FFmpeg`
-
----
-
-### 03 — Claude4SaaS
-
-**Developer tooling and AI agent workflows**
-
-\<a href="[https://github.com/mrankitpanicker/claude4saas](https://github.com/mrankitpanicker/claude4saas)">
-&#x20; \<img width="100%" src="[https://img.shields.io/badge/VIEW_REPOSITORY-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_REPOSITORY-0F172A?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-
-A developer-focused plugin marketplace and agent harness exploring structured AI development workflows.
-
-**Engineering areas**
-
-- Pipeline agents and execution guards.
-- Agent workflow orchestration.
-- Evaluation and quality controls.
-- Memory and context management.
-- Project bootstrap and documentation.
-
-`AI Agents` `Developer Tools` `Workflow Orchestration` `Evaluations`
-
----
-
-### 04 — AIM Systems Web
-
-**Public web and application infrastructure**
-
-\<a href="[https://github.com/mrankitpanicker/aimsystems](https://github.com/mrankitpanicker/aimsystems)">
-&#x20; \<img width="100%" src="[https://img.shields.io/badge/VIEW_REPOSITORY-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_REPOSITORY-0F172A?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-
-Public-facing application and website infrastructure, including Firebase configuration, application rules and Cloudflare Worker integrations.
-
-`React` `TypeScript` `Firebase` `Cloudflare Workers`
-
----
-
-## 04 / Architecture & systems engineering
-
-### Designing for execution. Engineering for recovery.
-
-I approach asynchronous systems around four core stages:
-
-1. **Admission** — Authenticate, authorize, validate quotas and establish capacity.
-2. **Execution** — Persist work, claim jobs atomically and execute within bounded concurrency.
-3. **Recovery** — Classify failures, retry safely, reconcile uncertain side effects and control replay.
-4. **Completion** — Persist results, acknowledge durable work and deliver outcomes through recoverable mechanisms.
-
-### Reference architecture
+<details open>
+<summary><strong>⚡ Full Decision-Tree & Recovery Topology (Mermaid)</strong></summary>
 
 ```mermaid
 flowchart TB
-    A["API / Webhook / Event"] --> B["Authentication & Tenant Authorization"]
-    B --> C{"Quota & Capacity"}
-    
-    C -->|Accepted| D["Persist Job + Outbox"]
-    C -->|Rejected| E["Rate Limit / Backpressure"]
+    subgraph ADMISSION["01 / ADMISSION"]
+        A["API / Webhook / Event"] --> B["Authenticate tenant<br/>Authorize operation"]
+        B --> C{"Quota and capacity<br/>available?"}
+        C -->|"Accept"| D["Persist job + outbox<br/>Stable idempotency key"]
+        C -->|"Reject / defer"| BP["Backpressure<br/>Rate limit / Retry-After"]
+    end
 
-    D --> Q[("Durable Queue")]
-    Q --> W["Worker / Supervisor"]
-    W --> X["Atomic Claim & Idempotency"]
-    
-    X --> R["Provider Routing"]
-    R --> AI["AI / External Service"]
+    subgraph EXECUTION["02 / DURABLE EXECUTION"]
+        Q[("Durable queue")] --> W["Worker / Supervisor<br/>Bounded concurrency"]
+        W --> CLAIM{"Atomically claim job<br/>Inspect execution state"}
+        CLAIM -->|"Completed"| EXISTING["Use persisted result"]
+        CLAIM -->|"Claim acquired"| ROUTE["Provider / Domain routing<br/>Deadline + Circuit breaker"]
+        CLAIM -->|"In progress"| DEFER["Defer duplicate<br/>Lease / recovery policy"]
+        ROUTE --> SERVICE["External AI<br/>or domain service"]
+    end
 
-    AI --> S{"Execution Outcome"}
-    
-    S -->|Success| P[("Persist Result")]
-    S -->|Retryable| RT["Retry + Backoff"]
-    S -->|Permanent / Uncertain| DLQ[("Dead Letter Queue")]
+    subgraph RECOVERY["03 / FAILURE & RECOVERY"]
+        CLASSIFY{"Classify outcome"}
+        RETRY["Bounded retry<br/>Backoff + Jitter"]
+        FALLBACK["Approved fallback<br/>Alternate provider / reduced capability"]
+        DLQ[("DLQ / Review queue")]
+        RECON["Inspect and reconcile<br/>Resolve uncertain side effects"]
+        CLASSIFY -->|"Safe to retry"| RETRY
+        CLASSIFY -->|"Permanent / exhausted / uncertain"| DLQ
+        DLQ --> RECON
+    end
 
-    RT --> Q
-    DLQ --> REC["Reconciliation / Review"]
-    REC -->|Approved Replay| Q
+    subgraph COMPLETION["04 / COMPLETION & OPERATIONS"]
+        RESULT[("Persist result<br/>Completion state + delivery outbox")]
+        ACK["Acknowledge job<br/>After durable completion"]
+        DELIVERY["Deliver result<br/>API / Event / Notification"]
+        OBS["Traces / Metrics / Logs / Audit"]
+        RESULT --> ACK
+        RESULT -->|"Outbox dispatcher"| DELIVERY
+    end
 
-    P --> O["Completion Outbox"]
-    O --> N["Event / API / Notification"]
+    D -->|"Outbox dispatcher"| Q
+    SERVICE -->|"Success"| RESULT
+    SERVICE -->|"Failure / timeout"| CLASSIFY
+    ROUTE -->|"Unavailable before execution"| FALLBACK
+    FALLBACK -->|"Success"| RESULT
+    FALLBACK -->|"Failure"| CLASSIFY
+    RETRY -->|"Delayed requeue"| Q
+    RECON -->|"Replay approved"| Q
+    EXISTING --> ACK
 
-    B -.-> OBS["Logs / Metrics / Traces / Audit"]
+    B -.-> OBS
     W -.-> OBS
-    S -.-> OBS
-    P -.-> OBS
+    CLASSIFY -.-> OBS
+    RESULT -.-> OBS
+
+    classDef entry fill:#0F172A,stroke:#38BDF8,color:#F8FAFC,stroke-width:2px
+    classDef process fill:#102A43,stroke:#0EA5E9,color:#F8FAFC,stroke-width:1.5px
+    classDef decision fill:#123B56,stroke:#7DD3FC,color:#F8FAFC,stroke-width:2px
+    classDef storage fill:#0C4A6E,stroke:#38BDF8,color:#F8FAFC,stroke-width:2px
+    classDef recovery fill:#172554,stroke:#60A5FA,color:#F8FAFC,stroke-width:1.5px
+    classDef observe fill:#083344,stroke:#22D3EE,color:#ECFEFF,stroke-width:2px
+
+    class A entry
+    class B,D,W,ROUTE,SERVICE,EXISTING,ACK,DELIVERY process
+    class C,CLAIM,CLASSIFY decision
+    class Q,RESULT storage
+    class BP,DEFER,RETRY,FALLBACK,DLQ,RECON recovery
+    class OBS observe
+
+    style ADMISSION fill:#080F1D,stroke:#1E3A5F,color:#BAE6FD
+    style EXECUTION fill:#080F1D,stroke:#1E3A5F,color:#BAE6FD
+    style RECOVERY fill:#080F1D,stroke:#1E3A5F,color:#BAE6FD
+    style COMPLETION fill:#080F1D,stroke:#1E3A5F,color:#BAE6FD
 ```
 
-### Engineering contracts
+</details>
 
-| Contract               | Implementation                                  |
-| ---------------------- | ----------------------------------------------- |
-| Durable acceptance     | Database persistence and transactional outbox   |
-| Duplicate protection   | Stable idempotency keys and atomic claims       |
-| Controlled execution   | Bounded concurrency and backpressure            |
-| Safe retries           | Retry budgets, exponential backoff and jitter   |
-| Failure isolation      | Circuit breakers and provider-level limits      |
-| Recovery               | DLQ, reconciliation and controlled replay       |
-| Reliable completion    | Persist results before acknowledging work       |
-| Operational visibility | Structured logs, metrics and distributed traces |
+### The Engineering Contract
 
-**Important:** At-least-once delivery does not guarantee exactly-once side effects. External operations require provider idempotency or explicit reconciliation.
+- **Admission is explicit:** Enforce tenant permissions, quotas, and capacity before accepting work.
+- **Acceptance is durable:** Persist the job before reporting acceptance; dispatch through an outbox.
+- **Execution has an owner:** Use atomic claims and a defined policy for expired leases and concurrent delivery.
+- **Retries preserve identity:** Keep stable operation keys and distinguish safe retries from uncertain outcomes.
+- **Work is bounded:** Apply concurrency limits, deadlines, and retry budgets.
+- **Completion survives failure:** Persist results before acknowledging jobs.
+- **Delivery is recoverable:** Use an outbox and idempotent consumers for downstream notifications or events.
+- **Recovery is controlled:** Inspect failed work before replay and apply fallbacks only where domain rules permit.
 
----
+> At-least-once delivery requires deliberate duplicate handling. External side effects need provider idempotency or reconciliation; a queue alone cannot guarantee exactly-once execution.
 
-## 05 / Technology landscape
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" />
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,ts,js,go,react,nextjs,fastapi,nodejs,postgres,redis,docker,kubernetes,terraform,azure,cloudflare,githubactions,prometheus,grafana,pytorch,vite,tailwind,firebase&perline=8&theme=dark](https://skillicons.dev/icons?i=python,ts,js,go,react,nextjs,fastapi,nodejs,postgres,redis,docker,kubernetes,terraform,azure,cloudflare,githubactions,prometheus,grafana,pytorch,vite,tailwind,firebase\&perline=8\&theme=dark)" /> \</p>
+<a id="projects"></a>
 
-### Languages & backend
+## `04 //` SELECTED WORK & DEPLOYMENTS (Click a Card)
 
-`Python` `TypeScript` `JavaScript` `Go` `SQL` `Bash`
+<div align="center">
 
-`FastAPI` `Pydantic` `SQLAlchemy` `Node.js` `Express` `Hono`
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://aimstudio.co.in/">
+        <img src="assets/card-apex-connect.svg" width="100%" alt="APEX Connect — Multi-Tenant Voice & WhatsApp AI Platform" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/mrankitpanicker/apex-ai-shortz">
+        <img src="assets/card-apex-shortz.svg" width="100%" alt="APEX AI Shortz — Distributed GPU Video Pipeline" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/mrankitpanicker/claude4saas">
+        <img src="assets/card-claude4saas.svg" width="100%" alt="claude4saas — Claude Code Agent Harness & Plugin Marketplace" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/mrankitpanicker/aimsystems">
+        <img src="assets/card-aim-systems.svg" width="100%" alt="AIM Systems Web — Public Platform & Edge Surface" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-### Frontend & application engineering
+</div>
 
-`React` `Next.js` `Vite` `Tailwind CSS` `shadcn/ui`
+<details>
+<summary><strong>📋 Expand Architecture & Stack Breakdown for Each Deployment</strong></summary>
 
-`Zustand` `TanStack Query` `React Flow` `Three.js`
+<br/>
 
-### Data & distributed execution
+- **01 · [APEX Connect](https://aimstudio.co.in/):** Multi-tenant AI voice and WhatsApp platform with real-time voice orchestration, appointment workflows, campaign execution, and strict separation between the cloud control plane and local media plane (`Voice AI` · `Multi-tenancy` · `Distributed Workers` · `Hybrid Architecture`).
+- **02 · [APEX AI Shortz](https://github.com/mrankitpanicker/apex-ai-shortz):** Local AI video generation engine built with FastAPI, Redis-backed job queues, VRAM-aware GPU workers, and an XTTS, Whisper, and FFmpeg media pipeline (`Python` · `FastAPI` · `Redis` · `GPU Workers` · `FFmpeg`).
+- **03 · [claude4saas](https://github.com/mrankitpanicker/claude4saas):** Claude Code plugin marketplace and agent harness covering pipeline agents, execution guards, evaluations, memory handling, effort routing, and project bootstrap (`Developer Tools` · `Agents` · `Evaluations` · `Workflow Orchestration`).
+- **04 · [AIM Systems Web](https://github.com/mrankitpanicker/aimsystems):** Public website and application surface featuring Firebase hosting/security rules and a Cloudflare Worker for CV uploads (`Web` · `Firebase` · `Cloudflare Workers`).
 
-`PostgreSQL` `MySQL` `Redis` `Firestore`
+</details>
 
-`Redis Streams` `Pub/Sub` `Workers` `Outbox` `WAL` `DLQ`
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" />
 
-### AI & machine learning
+<a id="stack"></a>
 
-`OpenAI` `Azure OpenAI` `Gemini` `Groq` `Llama`
+## `05 //` ENGINEERING TOOLKIT & DEPTH OF PRACTICE
 
-`Whisper` `Deepgram` `XTTS` `PyTorch` `CUDA` `Transformers`
+<div align="center">
 
-### Voice & communication
+![Technology introduction](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1800&color=38BDF8&center=true&vCenter=true&width=800&height=42&lines=Tools+selected+for+the+problem.+Architecture+shaped+by+the+constraints.)
 
-`Asterisk` `PJSIP` `SIP` `RTP` `Twilio` `Telnyx`
+![Technology logos](https://skillicons.dev/icons?i=python,ts,js,go,react,nextjs,fastapi,nodejs,express,postgres,mysql,redis,docker,kubernetes,terraform,azure,cloudflare,githubactions,prometheus,grafana,nginx,pytorch,vite,tailwind,firebase&perline=13&theme=dark)
 
-`WebSockets` `Audio Streaming` `TTS` `STT`
+</div>
 
-### Infrastructure & operations
+<br/>
 
-`Docker` `Kubernetes` `AKS` `Terraform` `Nginx`
+### Core Stack Badges
 
-`Azure` `Cloudflare` `GitHub Actions` `OpenTelemetry`
+![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8)
+![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=38BDF8)
+![Go](https://img.shields.io/badge/Go-0F172A?style=flat-square&logo=go&logoColor=38BDF8)
+![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8)
+![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8)
+![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=38BDF8)
+![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=38BDF8)
+![Redis](https://img.shields.io/badge/Redis-0F172A?style=flat-square&logo=redis&logoColor=38BDF8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8)
+![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8)
+![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=38BDF8)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0F172A?style=flat-square&logo=kubernetes&logoColor=38BDF8)
+![Terraform](https://img.shields.io/badge/Terraform-0F172A?style=flat-square&logo=terraform&logoColor=38BDF8)
+![Azure](https://img.shields.io/badge/Azure-0F172A?style=flat-square&logo=microsoftazure&logoColor=38BDF8)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-0F172A?style=flat-square&logo=cloudflare&logoColor=38BDF8)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-0F172A?style=flat-square&logo=opentelemetry&logoColor=38BDF8)
+![Prometheus](https://img.shields.io/badge/Prometheus-0F172A?style=flat-square&logo=prometheus&logoColor=38BDF8)
+![Grafana](https://img.shields.io/badge/Grafana-0F172A?style=flat-square&logo=grafana&logoColor=38BDF8)
+![PyTorch](https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&logo=pytorch&logoColor=38BDF8)
+![Asterisk](https://img.shields.io/badge/Asterisk-075985?style=flat-square)
+![WebSockets](https://img.shields.io/badge/WebSockets-0369A1?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-0369A1?style=flat-square)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-0E7490?style=flat-square)
+![CUDA](https://img.shields.io/badge/CUDA-075985?style=flat-square)
 
-`Prometheus` `Grafana` `Loki` `Sentry`
+### Depth of Practice
 
-### Testing & quality
+| Depth | Areas |
+| :--- | :--- |
+| **Deep specialization** | Python, FastAPI, Redis primitives, queues/workers, reliability engineering, voice-AI orchestration, multi-tenant backend architecture |
+| **Strong functional experience** | TypeScript, React, Node.js/Express, SQL databases, Docker, CI/CD, observability, frontend delivery |
+| **Working / intermediate** | Go, Kubernetes/AKS, Terraform, advanced frontend graphics, Cloudflare edge infrastructure |
+| **AI focus** | Integration, inference, routing, evaluation, GPU lifecycle, deterministic orchestration |
 
-`pytest` `Vitest` `Jest` `Playwright` `Supertest`
+<details>
+<summary><strong>🔍 Expand Full Technical Scope (Domains 01 – 09)</strong></summary>
 
-`k6` `fast-check` `Integration Testing` `Load Testing` `Chaos Testing`
+<br/>
 
----
+#### 01 · Languages, backend and developer interfaces
+- **Languages:** Python, TypeScript, JavaScript, Go, SQL, Bash, PowerShell, HTML, CSS.
+- **Configuration:** HCL/Terraform, YAML, JSON, Asterisk dialplan, Nginx configuration.
+- **Services:** FastAPI, Uvicorn, Pydantic, SQLAlchemy 2, Alembic, aiohttp, Node.js, Express, Hono.
+- **Contracts:** REST APIs, OpenAPI, Zod, JSON Schema, AJV.
+- **Real-time interfaces:** WebSockets, Socket.IO, Server-Sent Events, streaming and multipart uploads.
+- **Developer products:** Go SDKs, CLI tools, MCP servers and tools.
+- **Execution:** Redis-backed queues, workers, pub/sub, caching, rate limiting, and deterministic orchestration.
 
-## 06 / Engineering depth
+#### 02 · Frontend, visualization and offline applications
+- **Applications:** React, Next.js App Router, Vite, TypeScript, HTML, CSS, Tailwind CSS.
+- **State and data:** Zustand, TanStack Query, TanStack Table, React Router.
+- **UI:** shadcn/ui, Base UI, Lucide, Recharts, React Flow / XYFlow, Motion.
+- **Graphics:** Three.js, React Three Fiber, Drei, OGL/WebGL.
+- **Browser capabilities:** HLS.js, PWAs, service workers, Workbox, route-based code splitting.
+- **Offline data:** IndexedDB, Dexie, DuckDB WASM, offline synchronization, privacy-first browser tools.
 
-My experience is concentrated in a few areas rather than treating every tool as an equal specialization.
+#### 03 · AI integration, orchestration and evaluation
+- **Providers:** OpenAI APIs, Azure OpenAI, Groq, Llama, Gemini.
+- **Runtimes:** Hugging Face Transformers, local LLM endpoints, llama.cpp-style runtimes.
+- **Orchestration:** Model/provider routing, structured-output validation, prompt/configuration versioning.
+- **Retrieval:** RAG pipelines, vector memory, RedisVL.
+- **Resilience:** Provider fallbacks, keyword fallbacks, partial-result degradation.
+- **Runtime management:** Persistent workers, warm-model lifecycle, VRAM management, latency/concurrency/cost control.
+- **Evaluation:** Golden datasets and AI behaviour evaluations.
 
-| Engineering domain                  | Depth of practice              |
-| ----------------------------------- | ------------------------------ |
-| Python / FastAPI                    | Deep specialization            |
-| Redis / Workers / Coordination      | Deep specialization            |
-| Distributed workflow reliability    | Deep specialization            |
-| AI and voice orchestration          | Deep specialization            |
-| Multi-tenant backend architecture   | Deep specialization            |
-| TypeScript / React / Node.js        | Strong functional experience   |
-| SQL databases / Docker / CI/CD      | Strong functional experience   |
-| Kubernetes / AKS / Terraform        | Working experience             |
-| Go / Cloudflare edge infrastructure | Working experience             |
-| GPU inference / media pipelines     | Applied engineering experience |
+#### 04 · Real-time voice and telephony
+- **Telephony:** Asterisk, PJSIP, SIP, RTP, AudioSocket, BSNL SIP trunks, Twilio, Telnyx.
+- **Speech:** Deepgram, Whisper, Faster-Whisper, Azure Speech, Azure Neural TTS, Edge TTS, Kokoro, XTTS v2.
+- **Streaming:** WebSocket audio, framing, pacing, silence keepalive, and audio quality gates.
+- **Workflows:** Outbound campaigns, DID routing, call-state handling, CDRs, trunk-health gating.
+- **Architecture:** Cloud control-plane/local media-plane separation and OpenVPN media connectivity.
 
-### Additional technical scope
+#### 05 · Data, coordination and recovery
+- **Storage:** PostgreSQL, MySQL, Redis, Firestore, IndexedDB, Dexie, DuckDB WASM.
+- **Data access:** SQLAlchemy, psycopg, mysql2, migrations, composite indexes, subcollections.
+- **Governance:** Tenant isolation, soft deletes, optimistic concurrency, append-only audit records, tamper-evident chains.
+- **Durability:** At-least-once delivery, idempotency, transactional/durable outboxes, WAL, replay, reconciliation.
+- **Failure handling:** Retries, exponential backoff, dead-letter queues, circuit breakers.
+- **Coordination:** Adaptive backpressure, bounded concurrency, graceful shutdown, in-flight draining, single-authority supervision, split-brain prevention.
 
-\<details> \<summary>\<strong>Backend, APIs & developer interfaces\</strong>\</summary>
+#### 06 · Cloud, infrastructure and deployment
+- **Containers:** Docker, Compose, multi-stage builds, GPU containers.
+- **Kubernetes/AKS:** Deployments, StatefulSets, HPA, KEDA, Pod Disruption Budgets, Ingress, ConfigMaps, Secrets.
+- **Azure:** Container Registry, Key Vault, Virtual Networks, NSGs, Arc, Static Web Apps.
+- **Infrastructure:** Terraform, External Secrets Operator, cert-manager.
+- **Edge and hosting:** Nginx, Cloudflare Tunnel, Workers, Pages, Wrangler, Firebase Hosting.
+- **Delivery:** GitHub Actions, OIDC-based CI/CD, build/artifact caching, deployment health checks.
+- **Operations:** Rollbacks, backup/restore workflows, restore drills, hybrid cloud/edge deployments.
 
-- REST APIs, OpenAPI, JSON Schema, Zod and AJV.
-- WebSockets, Socket.IO, SSE and streaming uploads.
-- SQLAlchemy 2, Alembic, psycopg and database migrations.
-- Go SDKs, CLI applications and MCP servers.
-- API authentication, OAuth2, JWT and API keys.
-- Versioned contracts and integration boundaries.
+#### 07 · Security, observability and quality engineering
+- **Access:** Multi-tenant RBAC, permission matrices, JWT, OAuth2 with PKCE, API keys.
+- **Controls:** bcrypt, rate limiting, CORS, Helmet, OS keychain storage, secret injection, Key Vault.
+- **Security validation:** Tenant-isolation checks, SSRF/DNS-rebinding testing, credential and protected-path checks.
+- **Governance:** Audit trails, AI transparency and human-review documentation, compliance-oriented architecture.
+- **Telemetry:** OpenTelemetry, Prometheus, Grafana, Loki, Sentry, OTLP/gRPC, structured JSON logs, Pino.
+- **Signals:** Queue depth, stage-level traces, latency, failure classification, synthetic probes, health/readiness endpoints.
+- **Testing tools:** pytest, Vitest, Jest, Supertest, Playwright, k6, fast-check.
+- **Validation:** Integration, E2E, load, stress, soak, chaos, failure injection, WebSocket/Redis faults, rolling deployments.
+- **Operations:** Alerting, runbooks, incident diagnosis, rollback procedures, restore drills.
+- *Note: Strongest testing emphasis is failure-oriented infrastructure validation; unit-test depth varies by project.*
 
-\</details>
+#### 08 · Media pipelines, GPU inference and automation
+- **Media:** FFmpeg, FFmpeg WASM, MoviePy, PyAV, OpenCV, Librosa.
+- **Inference:** PyTorch, CUDA, Transformers, Diffusers, Accelerate, ONNX Runtime.
+- **Runtime exposure:** SpeechBrain, Pyannote Audio, Segment Anything, MediaPipe, InsightFace, PEFT, GGUF.
+- **Workflows:** GPU jobs, VRAM-aware lifecycle, low-VRAM inference, background removal, subtitles, forced alignment, ASS subtitles.
+- **Interfaces:** Gradio, PyQt6.
+- **Browser automation:** Playwright, Puppeteer, Cheerio, Beautiful Soup, Scrapling, Trafilatura, htmldate.
+- **Extraction:** Persistent browser sessions, SPA rendering, retryable multi-source scraping.
+- **Documents:** PDF parsing/generation, Mammoth, ExcelJS, SheetJS, OpenPyXL, WeasyPrint, Matplotlib, JSONPath.
 
-\<details> \<summary>\<strong>AI orchestration & evaluation\</strong>\</summary>
+#### 09 · Search, discovery and growth tooling
+- **Technical SEO:** Schema.org/JSON-LD, sitemaps, hreflang, Core Web Vitals.
+- **Tools:** Search Console, GA4, PageSpeed Insights, CrUX, Lighthouse.
+- **Research:** Keyword clustering, competitor analysis, backlinks, content briefs, E-E-A-T assessment.
+- **Specializations:** Local, international, e-commerce, and programmatic SEO.
+- **AI discovery:** GEO, AI citation readiness, search-experience analysis.
+- **Monitoring:** SEO drift, Bing visibility, IndexNow, evidence-backed recommendations.
 
-- Model and provider routing.
-- Structured output validation.
-- Prompt and configuration versioning.
-- RAG and RedisVL.
-- Provider fallbacks and partial-result degradation.
-- Golden datasets and behavioural evaluations.
-- GPU lifecycle, VRAM management and inference concurrency.
+</details>
 
-\</details>
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" />
 
-\<details> \<summary>\<strong>Distributed systems & data reliability\</strong>\</summary>
+<a id="principles"></a>
 
-- At-least-once delivery and idempotency.
-- Transactional and durable outboxes.
-- Write-ahead logging and replay.
-- Optimistic concurrency and composite indexes.
-- Dead-letter queues and reconciliation.
-- Adaptive backpressure and graceful shutdown.
-- Lease expiry, in-flight draining and split-brain prevention.
+## `06 //` OPERATING PRINCIPLES & ARCHITECTURE REVIEW
 
-\</details>
+<table>
+<tr>
+<td width="54%" valign="top">
 
-\<details> \<summary>\<strong>Infrastructure, security & observability\</strong>\</summary>
+| Principle | Engineering Consequence |
+| :--- | :--- |
+| **Start with business constraints** | Make cost, latency, scope, and operational trade-offs explicit |
+| **Make boundaries enforceable** | Treat tenant isolation, permissions, and API contracts as system behaviour |
+| **Assume dependencies fail** | Define timeouts, retries, fallbacks, circuit breakers, and degraded modes |
+| **Make repeated work safe** | Design for duplicate delivery, idempotency, replay, and reconciliation |
+| **Observe actual workflows** | Trace stages, queue depth, latency, failures, and recovery |
+| **Design the handover** | Include deployment procedures, runbooks, rollback, and restore workflows |
 
-- Docker, Compose, Kubernetes and AKS.
-- HPA, KEDA, StatefulSets and Pod Disruption Budgets.
-- Terraform and infrastructure automation.
-- Azure Key Vault and external secrets.
-- Multi-tenant RBAC and tenant isolation.
-- SSRF and DNS-rebinding security validation.
-- OpenTelemetry, Prometheus, Grafana and Loki.
-- Structured logs, distributed traces and audit trails.
-- Backup, restoration, deployment health checks and rollback.
+</td>
+<td width="46%" valign="top">
 
-\</details>
-
-\<details>
-\<summary>\<strong>Media, automation & browser engineering\</strong>\</summary>
-
-- FFmpeg, MoviePy, PyAV, OpenCV and Librosa.
-- PyTorch, CUDA, Transformers and ONNX Runtime.
-- XTTS, Whisper and forced alignment.
-- GPU background jobs and VRAM-aware execution.
-- Playwright, Puppeteer and browser automation.
-- Beautiful Soup, Trafilatura and web extraction.
-- PDF processing, Excel generation and document automation.
-
-\</details>
-
----
-
-## 07 / How I make engineering decisions
-
-```text
-01  Identify the actual business constraint.
-02  Define system boundaries and ownership.
-03  Establish authoritative state.
-04  Make acceptance and execution predictable.
-05  Bound concurrency, latency and cost.
-06  Design for dependency failure.
-07  Make duplicate execution safe.
-08  Instrument every important workflow.
-09  Define rollback, recovery and restoration.
-10  Make the system operable after handover.
+```yaml
+architecture_review_checklist:
+  01_failure_domain:  "What is the blast radius?"
+  02_authority:       "Who owns authoritative state?"
+  03_idempotency:     "What if this runs twice?"
+  04_isolation:       "Where is tenant boundary enforced?"
+  05_fallback:        "What if a model/trunk is down?"
+  06_bounds:          "How are concurrency & cost capped?"
+  07_telemetry:       "What evidence explains a failure?"
+  08_recovery:        "How do we rollback or reconcile?"
+  09_handover:        "Can another team operate this?"
 ```
 
-My preference is for explicit architecture, pragmatic implementation and measurable operational outcomes.
+</td>
+</tr>
+</table>
 
-I avoid unnecessary distributed complexity. A system should only become more complicated when its requirements justify that complexity.
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" />
 
----
+<a id="telemetry"></a>
 
-## 08 / GitHub activity
+## `07 //` GITHUB TELEMETRY & ACTIVITY
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=mrankitpanicker&show_icons=true&theme=github_dark&hide_border=true&title_color=38BDF8&icon_color=38BDF8](https://github-readme-stats.vercel.app/api?username=mrankitpanicker\&show_icons=true\&theme=github_dark\&hide_border=true\&title_color=38BDF8\&icon_color=38BDF8)" />
-&#x20; \<img height="165" src="[https://streak-stats.demolab.com?user=mrankitpanicker&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=mrankitpanicker\&theme=github-dark-blue\&hide_border=true)" />
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=mrankitpanicker&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=mrankitpanicker\&theme=github-compact\&hide_border=true\&area=true)" />
-\</p>
+<!-- CONTRIBUTION SNAKE ANIMATION -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrankitpanicker/mrankitpanicker/output/github-contribution-grid-snake-dark.svg" />
+  <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/mrankitpanicker/mrankitpanicker/output/github-contribution-grid-snake.svg" />
+</picture>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/mrankitpanicker](https://github.com/mrankitpanicker)">
-&#x20;   Explore all repositories and contributions →
-&#x20; \</a>
-\</p>
+<br/>
 
----
+<table>
+<tr>
+<td width="50%" align="center">
+  <a href="https://github.com/mrankitpanicker">
+    <img src="https://streak-stats.demolab.com?user=mrankitpanicker&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+  </a>
+</td>
+<td width="50%" align="center">
+  <a href="https://github.com/mrankitpanicker">
+    <img src="https://github-readme-stats.vercel.app/api?username=mrankitpanicker&show_icons=true&theme=github_dark&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="GitHub statistics" />
+  </a>
+</td>
+</tr>
+</table>
 
-\<a id="contact">\</a>
+**[View my GitHub profile and native contribution history →](https://github.com/mrankitpanicker)**
 
-## 09 / Let's engineer something meaningful.
+</div>
 
-I work with businesses and product teams that need more than isolated development tasks.
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" />
 
-I am interested in remote international engagements involving:
+<a id="contact"></a>
 
-- Product architecture and end-to-end engineering.
-- AI platforms and real-time voice systems.
-- Distributed systems and infrastructure engineering.
-- Technical leadership and platform modernization.
-- Production reliability and operational ownership.
+## `08 //` BUILD THE PRODUCT. PLAN FOR ITS OPERATION.
 
-**Geography:** UK · Europe · International
+<div align="center">
 
-\<p align="center">   \<a href="mailto\:ankit\@aimsystem.in">     \<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S_TALK-0284C7?style=for-the-badge&logo=gmail&logoColor=white" />   \</a>   \<a href="[https://www.linkedin.com/in/ankit-panicker/](https://www.linkedin.com/in/ankit-panicker/)">     \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=1800&color=38BDF8&center=true&vCenter=true&width=840&height=52&lines=Have+a+product+to+build+or+a+system+to+improve%3F;Let's+turn+requirements+into+an+operable+product." alt="Animated closing" />
 
-\<p align="center">   \<strong>AIM SYSTEMS\</strong>\<br/>   \<a href="[https://aimsystem.in/](https://aimsystem.in/)">aimsystem.in\</a> ·   \<a href="[https://aimstudio.co.in/](https://aimstudio.co.in/)">aimstudio.co.in\</a> ·   \<a href="[https://theankitpanicker.web.app/](https://theankitpanicker.web.app/)">Portfolio\</a> \</p>
+Available for **remote B2B product engineering and technical leadership engagements with UK and European teams**.
 
-\<p align="center">   \<em>Architecture to production. Ownership through operations.\</em> \</p>
+- **Product architecture & delivery:** Requirements through deployed applications.
+- **AI & voice systems:** Streaming workflows, integrations, orchestration, and evaluation.
+- **Platform reliability:** Distributed workers, recovery paths, observability, and operational tooling.
+- **Technical leadership:** Architecture decisions, engineering trade-offs, and maintainable delivery.
 
-\<p align="center">
-&#x20; \<a href="#top">↑ Back to top\</a>
-\</p>
+<br/>
 
-\<p align="center">
-&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:071525,50:075985,100:0EA5E9&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:071525,50:075985,100:0EA5E9\&height=100\&section=footer)" />
-\</p>
+[![Email Ankit](https://img.shields.io/badge/EMAIL-ankit%40aimsystem.in-0369A1?style=for-the-badge&logo=gmail&logoColor=white&labelColor=020617)](mailto:ankit@aimsystem.in)
+[![Connect on LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617)](https://www.linkedin.com/in/ankit-panicker/)
+
+<br/>
+
+**[AIM Systems](https://aimsystem.in/)** ·
+**[APEX Connect](https://aimstudio.co.in/)** ·
+**[Portfolio](https://theankitpanicker.web.app/)** ·
+**[GitHub](https://github.com/mrankitpanicker)**
+
+<br/>
+
+**ANKIT PANICKER**  
+*Architecture to production. Ownership through operations.*
+
+[↑ Back to top](#top)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0F172A,70:0369A1,100:0284C7&height=105&section=footer" alt="footer wave" />
+
+</div>
