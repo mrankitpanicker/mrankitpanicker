@@ -88,11 +88,31 @@ export const ankitPanicker = {
 </tr>
 </table>
 
+### Organizations
+
+<p align="center">
+  <a href="https://aimsystem.in/"><img src="assets/org-aim-systems.svg" width="49%" alt="AIM Systems — engineering and consulting" /></a>
+  <a href="https://aimstudio.co.in/"><img src="assets/org-aim-studio.svg" width="49%" alt="AIM Studio — product hub" /></a>
+  <a href="https://aimstudio.co.in/"><img src="assets/org-apex-connect.svg" width="49%" alt="APEX Connect — AI voice and WhatsApp platform" /></a>
+  <a href="https://github.com/mrankitpanicker?tab=repositories"><img src="assets/org-open-source.svg" width="49%" alt="Open source repositories" /></a>
+</p>
+
 <img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="divider" />
 
 <a id="ownership"></a>
 
 ## `02 //` WHAT I TAKE OWNERSHIP OF
+
+<p align="center">
+  <img src="assets/cap-architecture.svg" width="49%" alt="Product architecture" />
+  <img src="assets/cap-saas.svg" width="49%" alt="B2B SaaS" />
+  <img src="assets/cap-distributed.svg" width="49%" alt="Distributed execution" />
+  <img src="assets/cap-ai.svg" width="49%" alt="AI and voice" />
+  <img src="assets/cap-product.svg" width="49%" alt="Product engineering" />
+  <img src="assets/cap-devtools.svg" width="49%" alt="Developer interfaces" />
+  <img src="assets/cap-reliability.svg" width="49%" alt="Platform reliability" />
+  <img src="assets/cap-operations.svg" width="49%" alt="Operations" />
+</p>
 
 | Area | Engineering Focus & Operational Guarantees |
 | :--- | :--- |
@@ -178,12 +198,12 @@ flowchart TB
     CLASSIFY -.-> OBS
     RESULT -.-> OBS
 
-    classDef entry fill:#0F172A,stroke:#38BDF8,color:#F8FAFC,stroke-width:2px
-    classDef process fill:#102A43,stroke:#0EA5E9,color:#F8FAFC,stroke-width:1.5px
-    classDef decision fill:#123B56,stroke:#7DD3FC,color:#F8FAFC,stroke-width:2px
-    classDef storage fill:#0C4A6E,stroke:#38BDF8,color:#F8FAFC,stroke-width:2px
-    classDef recovery fill:#172554,stroke:#60A5FA,color:#F8FAFC,stroke-width:1.5px
-    classDef observe fill:#083344,stroke:#22D3EE,color:#ECFEFF,stroke-width:2px
+    classDef entry fill:#141C66,stroke:#141C66,color:#FFFFFF,stroke-width:2px
+    classDef process fill:#2A4FC4,stroke:#1E3A9E,color:#FFFFFF,stroke-width:1.5px
+    classDef decision fill:#FFFFFF,stroke:#2A4FC4,color:#141C66,stroke-width:2px
+    classDef storage fill:#1E3A9E,stroke:#141C66,color:#FFFFFF,stroke-width:2px
+    classDef recovery fill:#E8EEFB,stroke:#3A7BE6,color:#141C66,stroke-width:1.5px
+    classDef observe fill:#3A7BE6,stroke:#1E3A9E,color:#FFFFFF,stroke-width:2px
 
     class A entry
     class B,D,W,ROUTE,SERVICE,EXISTING,ACK,DELIVERY process
@@ -192,10 +212,10 @@ flowchart TB
     class BP,DEFER,RETRY,FALLBACK,DLQ,RECON recovery
     class OBS observe
 
-    style ADMISSION fill:#080F1D,stroke:#1E3A5F,color:#BAE6FD
-    style EXECUTION fill:#080F1D,stroke:#1E3A5F,color:#BAE6FD
-    style RECOVERY fill:#080F1D,stroke:#1E3A5F,color:#BAE6FD
-    style COMPLETION fill:#080F1D,stroke:#1E3A5F,color:#BAE6FD
+    style ADMISSION fill:#FFFFFF,stroke:#A9B8EA,color:#141C66
+    style EXECUTION fill:#FFFFFF,stroke:#A9B8EA,color:#141C66
+    style RECOVERY fill:#FFFFFF,stroke:#A9B8EA,color:#141C66
+    style COMPLETION fill:#FFFFFF,stroke:#A9B8EA,color:#141C66
 ```
 
 </details>
@@ -485,6 +505,8 @@ architecture_review_checklist:
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=1800&color=38BDF8&center=true&vCenter=true&width=840&height=52&lines=Have+a+product+to+build+or+a+system+to+improve%3F;Let's+turn+requirements+into+an+operable+product." alt="Animated closing" />
+
+<a href="mailto:ankit@aimsystem.in"><img src="assets/contact.svg" width="100%" alt="Have a product to build or a system to improve? Email ankit@aimsystem.in" /></a>
 
 Available for **remote B2B product engineering and technical leadership engagements with UK and European teams**.
 
